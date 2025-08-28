@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "sku": "SKU001",
+    "status": "pending",
+    "warehouse": "Warehouse A",
+    "qty": 5,
+    "createdAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": 2,
+    "sku": "SKU002",
+    "status": "shipped",
+    "warehouse": "Warehouse B",
+    "qty": 12,
+    "createdAt": "2024-01-14T15:45:00Z"
+  },
+  {
+    "id": 3,
+    "sku": "SKU003",
+    "status": "cancelled",
+    "warehouse": "Warehouse A",
+    "qty": 3,
+    "createdAt": "2024-01-13T09:20:00Z"
+  },
+  {
+    "id": 4,
+    "sku": "SKU004",
+    "status": "pending",
+    "warehouse": "Warehouse C",
+    "qty": 8,
+    "createdAt": "2024-01-12T14:15:00Z"
+  },
+  {
+    "id": 5,
+    "sku": "SKU005",
+    "status": "shipped",
+    "warehouse": "Warehouse B",
+    "qty": 20,
+    "createdAt": "2024-01-11T11:30:00Z"
+  }
+]
